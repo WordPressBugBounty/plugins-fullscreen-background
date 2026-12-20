@@ -4,7 +4,7 @@ Donate link: https://www.enweby.com/donate-now/
 Tags: full screen background video, fullscreen background image, fullscreen bckground video, full screen video, background image, background video on home.
 Requires PHP: 5.6
 Requires at least: 5.6
-Tested up to: 7.0
+Tested up to: 7.1
 Stable tag: trunk
 Version: 2.0.8
 License: GPLv2 or later
